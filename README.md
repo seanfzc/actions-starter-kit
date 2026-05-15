@@ -6,12 +6,11 @@ A curated collection of production-ready GitHub Actions workflows for solo devel
 
 | Workflow | What It Does |
 |----------|-------------|
-| Auto Deploy | Deploys on every push to main |
-| PR Checks | Lint + test on every PR |
-| Scheduled Tasks | Cron-based maintenance jobs |
-| Dependency Updates | Auto-PR weekly deps |
-| Security Audit | Weekly npm audit + dependency review |
-| Auto-Labeler | Labels PRs by changed files |
+| 🚀 Auto Deploy | Deploys on every push to main |
+| ✅ PR Checks | Lint + test on every PR |
+| ⏰ Scheduled Tasks | Cron-based maintenance jobs |
+| 📦 Dependency Updates | Auto-PR weekly deps |
+| 🔒 Security Audit | Weekly npm audit + dependency review |
 
 ## Usage
 
@@ -19,10 +18,14 @@ A curated collection of production-ready GitHub Actions workflows for solo devel
 2. Configure secrets in your repo settings
 3. Push and watch it run
 
+## Why pay for something you could write yourself?
+
+You *could* write these from scratch. Or you could drop them in and focus on what matters — your product. These templates have been tested across real projects and work out of the box.
+
 ## License
 
-MIT - do whatever you want with the templates.
+MIT — do whatever you want with the templates.
 
 ---
 
-[Buy me a coffee ☕](https://gumroad.com/l/actions-starter-kit)
+*If this saved you time:* [☕ Buy me a coffee](https://ko-fi.com/seanfzc)
