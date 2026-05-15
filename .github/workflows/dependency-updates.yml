@@ -1,0 +1,25 @@
+name: 📦 Dependency Updates
+on:
+  schedule:
+    - cron: 0 9 * * 1
+  workflow_dispatch:
+
+jobs:
+  deps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm update
+      - name: Create PR
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(deps): update dependencies"
+          branch: deps/weekly
+          title: "📦 Weekly dependency update"
+          body: Auto-generated weekly dependency update.
+          labels: dependencies
