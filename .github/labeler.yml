@@ -1,0 +1,10 @@
+auto-label:
+  - changed-files:
+      - any-glob-to-any-file: ['src/**/*']
+    label: 'src'
+  - changed-files:
+      - any-glob-to-any-file: ['docs/**/*']
+    label: 'docs'
+  - changed-files:
+      - any-glob-to-any-file: ['tests/**/*']
+    label: 'tests'
